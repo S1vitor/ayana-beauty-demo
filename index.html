@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Ayana Beauty: Ақтөбедегі косметология</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Noto+Serif+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#17110e;--gold:#e9c27f;--wine:#741a30;--paper:#fff;--wall:#dcbf92;--mist:#f1eeec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif Display",Georgia,serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,5.2vw,68px)}h2{font-size:clamp(32px,4.2vw,54px)}h3{font-size:22px}
+p,figure,blockquote,dl,dd{margin:0}a{color:inherit;text-underline-offset:4px}img{display:block;max-width:100%}
+.in{max-width:1240px;margin:auto}.band{padding:clamp(56px,7vw,104px) max(5vw,16px)}
+button,.btn{font:600 16px/1.2 "Golos Text",system-ui,sans-serif;cursor:pointer;border:0;border-radius:4px;color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:14px 30px;background:var(--wine);color:#fff;text-decoration:none;transition:background .2s}
+.btn:hover{background:#94233f}
+:focus-visible{outline:3px solid #c98a2c;outline-offset:3px}
+
+/* фасад с вывеской */
+.wall{background-color:var(--wall);background-image:linear-gradient(#0000 40%,#7b542b55),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='48'%3E%3Cpath d='M0 .5h96M0 24.5h96M24.5 0v24M72.5 24v24' stroke='%23b89662' stroke-width='1.6' fill='none'/%3E%3Cpath d='M26 2h70v21H26zM0 26h71v21H0z' fill='%23e6cda3' opacity='.45'/%3E%3C/svg%3E");padding:0 max(5vw,16px) clamp(44px,4vw,56px)}
+.top{display:flex;align-items:center;gap:clamp(16px,3vw,36px);padding:22px 0;font-weight:500}
+.top span{margin-right:auto}.top a{text-decoration:none}.top a:hover{text-decoration:underline}
+#lang{background:var(--ink);color:#fff;min-width:56px;min-height:44px}
+.sign{position:relative;margin-top:clamp(50px,4.4vw,60px);background:linear-gradient(100deg,#0c0a09,#2b2523 38%,#15110f 62%,#0a0807);box-shadow:0 0 0 2px #4a3b2a,0 22px 0 -8px #6a472355,0 34px 50px #3b230f77;padding:clamp(26px,3vw,40px) clamp(18px,5vw,70px);display:flex;align-items:center;gap:clamp(16px,4vw,56px)}
+.sign::before,.sign::after{content:"";position:absolute;top:-46px;width:44px;height:50px;background:radial-gradient(circle at 50% 100%,#fff6d8 0 11px,#0000 12px),linear-gradient(#17110e,#17110e) 50% 0/5px 36px no-repeat,linear-gradient(#17110e,#17110e) 50% 34px/38px 9px no-repeat}
+.sign::before{left:24%}.sign::after{right:24%}
+.beam{position:absolute;inset:0;background:radial-gradient(ellipse 30% 95% at 26% 0,#ffe9b855,#0000),radial-gradient(ellipse 30% 95% at 74% 0,#ffe9b855,#0000);pointer-events:none}
+.em{flex:none;width:clamp(68px,13vw,168px)}
+.gold{background:linear-gradient(175deg,#fff1cb 8%,#e9c27f 42%,#b98236 78%,#f0d197);-webkit-background-clip:text;background-clip:text;color:transparent}
+.name{font:700 clamp(24px,6.9vw,96px)/.98 "Noto Serif Display",Georgia,serif;text-transform:uppercase}
+.name small{display:block;font:500 clamp(14px,2vw,26px)/1.3 "Golos Text",sans-serif;margin-top:.5em;text-transform:none}
+
+.first{padding-top:clamp(40px,3.6vw,52px)}
+.lead{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,6vw,90px);align-items:end}
+.lead div{display:grid;gap:22px;justify-items:start}.lead p{font-size:19px}
+.open{display:flex;gap:10px;align-items:center;font-weight:600}.open::before{content:"";width:11px;height:11px;border-radius:50%;background:var(--c,#999)}
+
+/* работы */
+.works{padding-top:0}
+.head{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:end;margin-bottom:34px}.head p{max-width:46ch}
+.g{display:grid;grid-template-columns:1.55fr 1fr;grid-template-rows:1fr 1fr;gap:14px}
+.g figure{position:relative;overflow:hidden;background:#cbb5a8;min-height:250px}
+.g figcaption,.ba b{position:absolute;background:var(--ink);color:#fff;font:500 15px/1.3 "Golos Text",sans-serif;padding:9px 14px;pointer-events:none}
+.g figcaption{left:0;bottom:0}
+.ba{grid-row:1/3;aspect-ratio:940/760;width:100%;height:100%}
+.ba i{position:absolute;inset:0;background:url(https://i5.photo.2gis.com/photo-gallery/c82ea77b-3bf8-4d63-9e27-a4d7a295e86d.jpg) 50% 100%/auto 201%}
+.ba .was{background-position:50% 0;clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.ba b{top:14px}.ba b:nth-of-type(1){left:14px}.ba b:nth-of-type(2){right:14px}
+.ba u{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1px;background:#fff;pointer-events:none}
+.ba u::after{content:"";position:absolute;top:50%;left:50%;width:50px;height:50px;margin:-25px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Cpath d='M19 17l-8 8 8 8M31 17l8 8-8 8' fill='none' stroke='%23741a30' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100%;box-shadow:0 3px 14px #0005}
+.ba input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.ba:focus-within{outline:3px solid #c98a2c;outline-offset:3px}
+.lips img{position:absolute;width:78.67%;max-width:none;left:140%;top:0;transform-origin:0 0;transform:rotate(90deg)}
+.g .lips{aspect-ratio:3/2;min-height:0}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 45%;transform:scale(1.12);transform-origin:100% 70%}
+
+/* запись */
+.book{background:linear-gradient(120deg,#0d0a09,#2a2321 45%,#120e0c);color:#fff}
+.two{display:grid;grid-template-columns:1fr minmax(300px,400px);gap:clamp(32px,6vw,90px);align-items:start}
+fieldset{border:0;margin:34px 0 0;padding:0}legend{font:600 22px "Noto Serif Display",Georgia,serif;color:var(--gold);padding:0;margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips button{background:#3a322f;color:#fff;min-height:50px;padding:10px 18px;font-weight:500;text-align:left;transition:background .15s}
+.chips button:hover{background:#544843}.chips button[aria-pressed=true]{background:var(--gold);color:var(--ink)}
+.chips small{display:block;font-size:14px;font-weight:400;margin-top:3px}
+.days{display:grid;grid-template-columns:repeat(7,1fr)}.days button{text-align:center;padding:8px 2px}
+.hours{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr))}.hours button{text-align:center;padding:8px 4px}
+.msg{position:sticky;top:24px;background:#fff;color:var(--ink);padding:28px;border-radius:4px;display:grid;gap:18px;box-shadow:0 0 70px #e9c27f33}
+#text{white-space:pre-line;background:#e2f4d9;border-radius:4px 16px 16px 16px;padding:16px;min-height:170px}
+.msg .n{font-size:14px}
+
+/* отзывы */
+.rv{background:var(--mist)}
+.rt{display:grid;grid-template-columns:auto 1fr auto;gap:18px 30px;align-items:center}
+.num{font:600 clamp(84px,11vw,150px)/.8 "Noto Serif Display",Georgia,serif;color:var(--wine)}
+.arr{display:flex;gap:10px}.arr button{width:54px;height:54px;background:var(--ink);color:#fff;font-size:22px}.arr button:hover{background:var(--wine)}
+.line{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:42px calc(-1*max(5vw,16px)) 0;padding:4px max(5vw,16px) 18px;scroll-padding-left:max(5vw,16px);scrollbar-color:var(--wine) transparent}
+.line article{flex:0 0 min(350px,82vw);scroll-snap-align:start;background:#fff;padding:28px;display:flex;flex-direction:column;gap:16px;min-height:280px}
+.line article.q{background:var(--wine);color:#fff}.line blockquote{font:600 29px/1.2 "Noto Serif Display",Georgia,serif}
+.st{color:#b97c1f;font-size:19px;line-height:1}.q .st{color:var(--gold)}
+.line footer{margin-top:auto;font-size:15px}.line footer b{display:block;font-size:17px}
+.src{font-size:15px;margin-top:20px}
+
+/* адрес */
+.go{display:grid;grid-template-columns:1fr 1fr}
+.go .t{padding:clamp(56px,7vw,104px) 5vw;padding-left:max(5vw,16px,calc((100vw - 1240px)/2));align-self:center}
+.go img{width:100%;height:100%;max-height:760px;object-fit:cover;object-position:50% 42%}
+dl{display:grid;gap:20px;margin:32px 0}dt{font-size:15px}dd{font-size:20px;font-weight:500}
+.end{background:var(--ink);color:#fff;font-size:15px;padding:28px max(5vw,16px)}
+.fix{display:none}
+@media(max-width:860px){
+.lead,.two,.go{grid-template-columns:1fr}.g{grid-template-columns:1fr 1fr;grid-template-rows:auto}.ba{grid-row:auto;grid-column:1/-1;height:auto}.msg{position:static}
+.go img{height:440px}.go .t{padding-inline:16px}.top{flex-wrap:wrap}.top a{display:none}
+.fix{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;box-shadow:0 8px 28px #0006;transition:transform .25s}.fix.off{transform:translateY(90px)}
+.end{padding-bottom:96px}}
+@media(max-width:560px){.g{grid-template-columns:1fr}.g .cover{aspect-ratio:1}.ba b{font-size:14px;padding:7px 11px}.rt{grid-template-columns:auto 1fr}.arr{display:none}.sign::before{left:14%}.sign::after{right:14%}.days{gap:5px}.days button{font-size:13.5px}.days small{font-size:13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="wall"><div class="in">
+<div class="top"><span data-ru="Актобе, Алтын Орда, 338а">Ақтөбе, Алтын Орда, 338а</span>
+<a href="#works" data-ru="Работы">Жұмыстар</a><a href="#book" data-ru="Запись">Жазылу</a><a href="#reviews" data-ru="Отзывы">Пікірлер</a><a href="#go" data-ru="Контакты">Байланыс</a>
+<button id="lang" type="button" aria-label="Сменить язык на русский">Рус</button></div>
+<div class="sign"><div class="beam"></div>
+<svg class="em" viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="au" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1cb"/><stop offset=".5" stop-color="#e9c27f"/><stop offset="1" stop-color="#b98236"/></linearGradient></defs><circle cx="60" cy="60" r="58" fill="url(#au)"/><circle cx="60" cy="60" r="51" fill="none" stroke="#17110e" stroke-width="1.5"/><text x="60" y="77" text-anchor="middle" font-family="Noto Serif Display,Georgia,serif" font-weight="600" font-size="48" fill="#17110e">AB</text></svg>
+<div class="name gold">Ayana<br>Berikbayevna<small>beauty</small></div></div>
+</div></header>
+
+<main>
+<section class="band first"><div class="in lead">
+<h1 data-ru="Своя красота, только заметнее">Өз сұлулығың, тек айқынырақ</h1>
+<div><p data-ru="Чистка лица, уход за кожей, губы и перманентный макияж бровей. Каждый день с 08:00 до 23:00.">Бет тазалау, тері күтімі, ерін және қастың перманентті макияжы. Күн сайын 08:00–23:00.</p>
+<p class="open" id="open"></p><a class="btn" href="#book" data-ru="Записаться">Жазылу</a></div>
+</div></section>
+
+<section class="band works" id="works"><div class="in">
+<div class="head"><h2 data-ru="Работы салона">Салон жұмыстары</h2><p data-ru="Потяните линию на фото: слева брови до процедуры, справа после.">Суреттегі сызықты жылжытыңыз: сол жақта процедураға дейін, оң жақта кейін.</p></div>
+<div class="g">
+<figure class="ba" id="ba"><i></i><i class="was"></i><b data-ru="До">Дейін</b><b data-ru="После">Кейін</b><u></u><input id="cmp" type="range" min="0" max="100" value="50" aria-label="До / после"><figcaption data-ru="Перманентный макияж бровей">Қастың перманентті макияжы</figcaption></figure>
+<figure class="lips"><img src="https://i3.photo.2gis.com/photo-gallery/7e1b6cd2-9712-4984-9e11-cd3e3075f275.jpg" alt=""><figcaption data-ru="Губы">Ерін</figcaption></figure>
+<figure class="cover"><img src="https://i9.photo.2gis.com/photo-gallery/d7bc8e5e-60d8-473d-9672-09263559a8ad.jpg" alt=""><figcaption data-ru="Процедура в кабинете">Кабинеттегі процедура</figcaption></figure>
+</div></div></section>
+
+<section class="band book" id="book"><div class="in two">
+<div><h2 data-ru="Соберите свою запись">Жазылуды өзіңіз құрастырыңыз</h2>
+<fieldset><legend data-ru="Что делаем?">Не істейміз?</legend><div class="chips" id="svc"></div></fieldset>
+<fieldset><legend data-ru="К кому?">Кімге?</legend><div class="chips" id="who"></div></fieldset>
+<fieldset><legend data-ru="Когда?">Қашан?</legend><div class="chips days" id="day"></div></fieldset>
+<fieldset><legend data-ru="Во сколько?">Сағат нешеде?</legend><div class="chips hours" id="hour"></div></fieldset></div>
+<div class="msg"><h3 data-ru="Ваше сообщение">Сіздің хабарламаңыз</h3><p id="text" aria-live="polite"></p>
+<a class="btn" id="wa" target="_blank" rel="noopener" data-ru="Отправить в WhatsApp">WhatsApp-қа жіберу</a>
+<p class="n" data-ru="Салон ответит и подтвердит цену и время.">Салон жауап беріп, бағасы мен уақытын растайды.</p></div>
+</div></section>
+
+<section class="band rv" id="reviews"><div class="in">
+<div class="rt"><div class="num">5,0</div><div><h2 data-ru="Отзывы">Пікірлер</h2><p data-ru="63 оценки и 43 отзыва в 2ГИС">2ГИС-те 63 баға және 43 пікір</p></div>
+<div class="arr"><button type="button" id="prev" aria-label="Назад">←</button><button type="button" id="next" aria-label="Вперёд">→</button></div></div>
+<div class="line" id="line" tabindex="0"></div>
+<p class="src"><span data-ru="Отзывы клиентов 2ГИС, кратко пересказаны.">2ГИС клиенттерінің пікірлері, қысқаша мазмұны.</span> <a target="_blank" rel="noopener" href="https://2gis.kz/aktobe/firm/70000001113229213/tab/reviews" data-ru="Читать все отзывы">Барлық пікірді оқу</a></p>
+</div></section>
+
+<section class="go" id="go">
+<div class="t"><h2 data-ru="Приходите">Келіңіз</h2><dl>
+<div><dt data-ru="Адрес">Мекенжай</dt><dd data-ru="Актобе, мкр. Алтын Орда, 338а, 1 этаж">Ақтөбе, Алтын Орда ы/а, 338а, 1-қабат</dd></div>
+<div><dt data-ru="Время работы">Жұмыс уақыты</dt><dd data-ru="Каждый день, 08:00–23:00">Күн сайын, 08:00–23:00</dd></div>
+<div><dt>Телефон</dt><dd><a href="tel:+77071104108">+7 707 110 41 08</a></dd></div>
+<div><dt data-ru="Оплата">Төлем</dt><dd data-ru="Карта, наличные, перевод, QR">Карта, қолма-қол, аударым, QR</dd></div></dl>
+<a class="btn" target="_blank" rel="noopener" href="https://2gis.kz/aktobe/directions/points/%7C57.1432%2C50.273568%3B70000001113229213" data-ru="Как добраться">Қалай жетуге болады</a></div>
+<img src="https://i3.photo.2gis.com/photo-gallery/56cf4e98-6bca-430d-8b8e-48c7435045dc.jpg" alt="Ayana Berikbayevna Beauty" loading="lazy">
+</section>
+</main>
+<footer class="end"><div class="in" data-ru="Пример сайта для показа владельцу. Это не официальный сайт Ayana Beauty. Фотографии, рейтинг и отзывы (в пересказе) взяты из карточки салона в 2ГИС.">Салон иесіне көрсетуге арналған сайт үлгісі. Бұл Ayana Beauty ресми сайты емес. Суреттер, рейтинг және пікірлер (қысқаша мазмұны) салонның 2ГИС парақшасынан алынған.</div></footer>
+<a class="btn fix" id="fix" href="#book" data-ru="Записаться">Жазылу</a>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+let L=0; // 0 қазақша, 1 русский
+// [қазақша, русский]
+const SVC=[['Бет тазалау','Чистка лица'],['Биоревитализация','Биоревитализация'],['Плазмолифтинг','Плазмолифтинг'],['Ерін үлкейту','Увеличение губ'],['Қас перманенті','Перманент бровей']];
+const WHO=[['Аяна','Аяна','косметология, ерін','косметология, губы'],['Арай','Арай','қас перманенті','перманент бровей'],['Карина','Карина','косметология','косметология']];
+const ALL='https://2gis.kz/aktobe/firm/70000001113229213/tab/reviews', R=i=>'https://2gis.kz/reviews/70000001113229213/review/'+i;
+// q:1 — дословная цитата, остальные — короткий пересказ
+const REV=[
+{q:1,n:'Ляззат',t:['«Прекрасная косметология. Аяна мастер супер»','«Прекрасная косметология. Аяна мастер супер»'],d:['6 рет келген','6 посещений'],u:R(301456621)},
+{n:'Dilnaz',t:['Аянаны ең жақсы шебер деп санайды және басқаларға да кеңес береді.','Считает Аяну лучшим мастером и советует её другим.'],d:['шебер Аяна','мастер Аяна'],u:R(258983276)},
+{n:'Карина',t:['Процедура жайлы әрі ауыртпай өткен. Косметологқа қайта келмек.','Процедура прошла комфортно и без боли. Собирается прийти к косметологу снова.'],d:['косметология','косметология'],u:R(301456413)},
+{n:'Жибек',t:['Шебердің әр кезеңді түсіндіргені және ұқыптылығы ұнаған.','Понравилось, что мастер объясняла каждый этап и работала бережно.'],d:['блефаропластика','блефаропластика'],u:R(260004981)},
+{n:'i b.',t:['Салонға 7 рет келген және жұмысқа жоғары баға берген.','Семь посещений салона и высокая оценка работы.'],d:['7 рет келген','7 посещений'],u:R(247001536)},
+{n:'Мира',t:['Қасы табиғи шыққан, барлық тілегі ескерілген. Достарына кеңес бермек.','Брови вышли естественными, все пожелания учли. Будет советовать знакомым.'],d:['қас, шебер Арай','брови, мастер Арай'],u:ALL},
+{n:'Еңлік',t:['Терісі ылғалданып, ерні табиғи көрінеді. Нәтиже дәл ойлағандай болған.','Кожа стала увлажнённой, губы выглядят естественно. Результат как и хотелось.'],d:['биоревитализация, шебер Аяна','биоревитализация, мастер Аяна'],u:ALL},
+{n:'Ұлболсын',t:['Кабинет пен құралдардың тазалығын және бәрін қазақша түсіндіргенін бағалаған.','Оценила чистоту кабинета и инструментов и то, что всё объяснили на казахском.'],d:['салон туралы','о салоне'],u:ALL},
+{n:'Меруерт',t:['Терісі сергіп, күтім туралы толық кеңес алған.','Кожа посвежела, а по уходу дали подробные советы.'],d:['шебер Карина','мастер Карина'],u:ALL}];
+const WD=[['Жс','Дс','Сс','Ср','Бс','Жм','Сб'],['Вс','Пн','Вт','Ср','Чт','Пт','Сб']];
+const pick={svc:new Set([0]),who:-1,day:-1,hour:-1};
+const now=()=>new Date(Date.now()+5*36e5); // Ақтөбе уақыты, UTC+5
+const date=i=>{const d=now();d.setUTCDate(d.getUTCDate()+i);return d};
+const dm=d=>String(d.getUTCDate()).padStart(2,'0')+'.'+String(d.getUTCMonth()+1).padStart(2,'0');
+const fixed=[...document.querySelectorAll('[data-ru]')].map(e=>[e,e.textContent,e.dataset.ru]);
+const chip=(k,i,h,on,off)=>`<button type="button" data-k="${k}" data-i="${i}" aria-pressed="${on}"${off?' disabled style="opacity:.35;cursor:default"':''}>${h}</button>`;
+const late=h=>pick.day===0&&h<=now().getUTCHours();
+const message=()=>{
+  const s=[...pick.svc].sort().map(i=>SVC[i][L]).join(', '),m=pick.who<0?['кез келген','любой'][L]:WHO[pick.who][L];
+  const w=pick.day<0&&pick.hour<0?['бос уақытыңызды айтыңызшы','подскажите свободное время'][L]:[pick.day<0?'':dm(date(pick.day)),pick.hour<0?'':String(pick.hour).padStart(2,'0')+':00'].filter(Boolean).join(', ');
+  return L?`Здравствуйте! Хочу записаться в Ayana Beauty.\nУслуга: ${s||'нужна консультация'}\nМастер: ${m}\nКогда: ${w}`:`Сәлеметсіз бе! Ayana Beauty салонына жазылғым келеді.\nҚызмет: ${s||'кеңес керек'}\nШебер: ${m}\nУақыты: ${w}`;
+};
+const draw=()=>{
+  if(pick.hour>=0&&late(pick.hour))pick.hour=-1;
+  $('svc').innerHTML=SVC.map((s,i)=>chip('svc',i,s[L],pick.svc.has(i))).join('');
+  $('who').innerHTML=WHO.map((s,i)=>chip('who',i,`${s[L]}<small>${s[2+L]}</small>`,pick.who===i)).join('');
+  $('day').innerHTML=Array.from({length:14},(_,i)=>{const d=date(i);return chip('day',i,`<small>${WD[L][d.getUTCDay()]}</small>${dm(d)}`,pick.day===i)}).join('');
+  $('hour').innerHTML=Array.from({length:15},(_,i)=>i+8).map(h=>chip('hour',h,h+':00',pick.hour===h,late(h))).join('');
+  const m=message();$('text').textContent=m;$('wa').href='https://wa.me/77071104108?text='+encodeURIComponent(m);
+};
+const page=()=>{
+  document.documentElement.lang=L?'ru':'kk';$('lang').textContent=L?'Қаз':'Рус';
+  $('lang').setAttribute('aria-label',L?'Тілді қазақшаға ауыстыру':'Сменить язык на русский');
+  fixed.forEach(([e,k,r])=>e.textContent=L?r:k);
+  const h=now().getUTCHours(),on=h>=8&&h<23,o=$('open');
+  o.textContent=on?['Қазір ашық, 23:00-ге дейін','Сейчас открыто, до 23:00'][L]:['Қазір жабық, 08:00-де ашылады','Сейчас закрыто, откроется в 08:00'][L];
+  o.style.setProperty('--c',on?'#2f9e44':'#b3261e');
+  $('line').innerHTML=REV.map(r=>`<article class="${r.q?'q':''}"><div class="st" role="img" aria-label="5/5">★★★★★</div>${r.q?`<blockquote>${r.t[L]}</blockquote>`:`<p>${r.t[L]}</p>`}<footer><b>${r.n}</b>${r.d[L]}<br><a href="${r.u}" target="_blank" rel="noopener">${['2ГИС-те оқу','Читать в 2ГИС'][L]}</a></footer></article>`).join('');
+  draw();
+};
+$('book').addEventListener('click',e=>{
+  const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k,i=+b.dataset.i;
+  if(k==='svc')pick.svc.has(i)?pick.svc.delete(i):pick.svc.add(i);else pick[k]=pick[k]===i?-1:i;
+  draw();document.querySelector(`[data-k=${k}][data-i="${i}"]`).focus({preventScroll:true});
+});
+$('lang').onclick=()=>{L=1-L;page()};
+$('cmp').oninput=e=>$('ba').style.setProperty('--x',e.target.value+'%');
+const slide=n=>$('line').scrollBy({left:n*366,behavior:'smooth'});
+$('prev').onclick=()=>slide(-1);$('next').onclick=()=>slide(1);
+const io=new IntersectionObserver(x=>$('fix').classList.toggle('off',x[0].isIntersecting));io.observe($('book'));
+page();
+}
+</script>
+</body>
+</html>
